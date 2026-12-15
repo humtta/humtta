@@ -13,12 +13,12 @@ Some of my recent GitHub activity, automatically updated with [readme-scribe].
 
 ### Latest projects
 
+- [humtta/proton-authenticator-decrypt](https://github.com/humtta/proton-authenticator-decrypt): A CLI to decrypt Proton Authenticator exports.
 - [humtta/opencode-sandbox](https://github.com/humtta/opencode-sandbox): My Docker sandbox for OpenCode.
 - [humtta/epub-metadata](https://github.com/humtta/epub-metadata): A TUI for editing EPUB metadata.
 - [humtta/dotfiles](https://github.com/humtta/dotfiles): My configuration files.
 - [humtta/skills](https://github.com/humtta/skills): My agent skills.
 - [humtta/error-as-value](https://github.com/humtta/error-as-value): A TypeScript package to handle errors as values.
-- [humtta/fedora-setup](https://github.com/humtta/fedora-setup): My Fedora Workstation setup script.
 
 ### Latest pull requests
 
@@ -29,7 +29,7 @@ Some of my recent GitHub activity, automatically updated with [readme-scribe].
 - ![Status](assets/pr-open.svg) [Remove zwsp characters from mdx files](https://github.com/jetify-com/docs/pull/38) on [jetify-com/docs](https://github.com/jetify-com/docs) (3 months ago).
 - ![Status](assets/pr-open.svg) [Update nodejs devbox plugin to 0.0.5](https://github.com/jetify-com/docs/pull/37) on [jetify-com/docs](https://github.com/jetify-com/docs) (3 months ago).
 - ![Status](assets/pr-open.svg) [Add nushell instructions to activate devbox global](https://github.com/jetify-com/docs/pull/36) on [jetify-com/docs](https://github.com/jetify-com/docs) (3 months ago).
-- ![Status](assets/pr-merged.svg) [Add devbox global info command](https://github.com/jetify-com/devbox/pull/2959) on [jetify-com/devbox](https://github.com/jetify-com/devbox) (3 months ago).
+- ![Status](assets/pr-merged.svg) [Add devbox global info command](https://github.com/jetify-com/devbox/pull/2959) on [jetify-com/devbox](https://github.com/jetify-com/devbox) (4 months ago).
 - ![Status](assets/pr-merged.svg) [Update devbox global activation instructions](https://github.com/jetify-com/devbox/pull/2953) on [jetify-com/devbox](https://github.com/jetify-com/devbox) (4 months ago).
 - ![Status](assets/pr-merged.svg) [Fix tool name in README](https://github.com/essentialkaos/shdoc/pull/218) on [essentialkaos/shdoc](https://github.com/essentialkaos/shdoc) (6 months ago).
 
