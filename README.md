@@ -13,12 +13,12 @@ Some of my recent GitHub activity, automatically updated with [readme-scribe].
 
 ### Latest projects
 
+- [humtta/totp-generator](https://github.com/humtta/totp-generator): A website for generating TOTP tokens.
 - [humtta/proton-authenticator-decrypt](https://github.com/humtta/proton-authenticator-decrypt): A CLI to decrypt Proton Authenticator exports.
 - [humtta/opencode-sandbox](https://github.com/humtta/opencode-sandbox): My Docker sandbox for OpenCode.
 - [humtta/epub-metadata](https://github.com/humtta/epub-metadata): A TUI for editing EPUB metadata.
 - [humtta/dotfiles](https://github.com/humtta/dotfiles): My configuration files.
 - [humtta/skills](https://github.com/humtta/skills): My agent skills.
-- [humtta/error-as-value](https://github.com/humtta/error-as-value): A TypeScript package to handle errors as values.
 
 ### Latest pull requests
 
